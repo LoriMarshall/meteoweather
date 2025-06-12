@@ -59,8 +59,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/open-meteo/sdk.git",
       "state" : {
-        "revision" : "fa5429dae4898a9369de3637fe5171c8404cc9db",
-        "version" : "1.11.8"
+        "revision" : "df6da44757b014199275bff3b03df7b5d9876d94",
+        "version" : "1.18.6"
       }
     },
     {
